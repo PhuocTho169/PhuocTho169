@@ -1,4 +1,3 @@
-<img width="447" height="447" alt="image" src="https://github.com/user-attachments/assets/d69df9f9-d8a7-4824-b773-24d75c1270ae" /><img width="447" height="447" alt="image" src="https://github.com/user-attachments/assets/f2c2846b-cda0-4e0e-8e9c-3c261bbf6024" /><img width="447" height="447" alt="image" src="https://github.com/user-attachments/assets/8e7b29e9-5881-4629-8331-e10fa6e99376" /><div align="center">
 
 <img src="https://images.alphacoders.com/612/thumb-1920-612530.jpg" width="100%" alt="Underwater city banner with a whale" />
 
